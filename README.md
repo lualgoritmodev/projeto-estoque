@@ -9,3 +9,7 @@ A estrutura segue MVC. `controllers/` recebe as ações, `models/` concentra a i
 ## Como explorar localmente
 
 Use um servidor local com PHP e um banco MySQL compatível. Revise os scripts em `bd_estoque/` para preparar um banco de teste e ajuste a conexão e a URL local em `config.php` e `environment.php`. O ponto de entrada é `index.php`.
+
+## Origem do projeto
+
+Este projeto foi desenvolvido originalmente na minha conta anterior, [`lualgoritmo`](https://github.com/lualgoritmo/projeto_estoque). Trouxe o repositório para esta conta com o histórico de commits preservado.
